@@ -23,11 +23,11 @@ I'm a Senior Research Assistant in [Quantitative Risk Analysis](https://www.fede
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://gordonelnagar.dev/libya-project/"><img src="assets/tripoli.png" alt="Tripoli: Open Source. A map pin for Jdeida prison with its sources and a timeline." width="100%"></a>
+      <a href="https://tripoli.gordonelnagar.dev/"><img src="assets/tripoli.png" alt="Tripoli: Open Source. A map pin for Jdeida prison with its sources and a timeline." width="100%"></a>
       <h3><a href="https://github.com/gelnagar/libya-project">Tripoli: Open Source</a></h3>
       <p>A sourced map of Libya under Gaddafi, 1969–2011, built first for relatives who lived through it. Each pin shows what happened, when, and the exact passage that says so, laid over declassified satellite film.</p>
       <p><b>745 sources · 1,389 claims · English and Arabic</b></p>
-      <p><a href="https://gordonelnagar.dev/libya-project/">Open the map</a> · <a href="https://github.com/gelnagar/libya-project">Code</a></p>
+      <p><a href="https://tripoli.gordonelnagar.dev/">Open the map</a> · <a href="https://github.com/gelnagar/libya-project">Code</a></p>
     </td>
     <td width="33%" valign="top">
       <a href="https://gordonelnagar.dev/nmac/"><img src="assets/leman.png" alt="The Leman. Front maps of the 1915 gas attacks at Ypres with ground lost per attack." width="100%"></a>
