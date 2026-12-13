@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Gordon Elnagar. AI engineering, agentic pipelines, data made visual.">
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#171d26" stroke-width="1"/></pattern></defs>
+<rect width="1200" height="300" fill="#0d1117"/><rect width="1200" height="300" fill="url(#g)"/>
+<rect x="1" y="1" width="1198" height="298" fill="none" stroke="#30363d" stroke-width="2"/>
+<rect x="56" y="62" width="12" height="12" fill="#2f62ff"/>
+<text x="80" y="73" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="2.5" fill="#8b949e">AI ENGINEERING · AGENTIC SYSTEMS</text>
+<text x="54" y="150" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="-2" fill="#e6edf3">Gordon Elnagar</text>
+<text x="56" y="196" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="22" fill="#e6edf3" opacity=".82">Agentic pipelines over messy text and hard numbers.</text>
+<text x="56" y="226" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="22" fill="#e6edf3" opacity=".82">Every answer traceable to its source.</text>
+<g>
+<rect x="680" y="52" width="192" height="68" fill="#e6edf3"/>
+<rect x="676" y="48" width="192" height="68" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+<text x="692" y="75" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#8b949e">DATA LAKE</text>
+<text x="692" y="100" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">Unstructured text</text>
+<rect x="680" y="188" width="192" height="68" fill="#e6edf3"/>
+<rect x="676" y="184" width="192" height="68" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+<text x="692" y="211" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#8b949e">WAREHOUSE</text>
+<text x="692" y="236" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">Structured data</text>
+<rect x="920" y="120" width="104" height="68" fill="#e6edf3"/>
+<rect x="916" y="116" width="104" height="68" fill="#2f62ff" stroke="#e6edf3" stroke-width="2"/>
+<text x="932" y="143" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#ffffff">PIPELINE</text>
+<text x="932" y="168" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">Agents</text>
+<rect x="1070" y="120" width="92" height="68" fill="#e6edf3"/>
+<rect x="1066" y="116" width="92" height="68" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+<text x="1082" y="143" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#8b949e">OUTPUT</text>
+<text x="1082" y="168" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">Reports</text>
+<path d="M872 82 C894.0 82,894.0 140,908 140" fill="none" stroke="#e6edf3" stroke-width="2"/><path d="M916 140 l-10 -5 v10 z" fill="#e6edf3"/><path d="M872 218 C894.0 218,894.0 162,908 162" fill="none" stroke="#e6edf3" stroke-width="2"/><path d="M916 162 l-10 -5 v10 z" fill="#e6edf3"/><path d="M1024 150 C1045.0 150,1045.0 150,1058 150" fill="none" stroke="#e6edf3" stroke-width="2"/><path d="M1066 150 l-10 -5 v10 z" fill="#e6edf3"/>
+</g>
+</svg>
